@@ -22,7 +22,7 @@ charset-normalizer==3.5.3
     # via requests
 h11==0.16.0
     # via wsproto
-idna==3.20
+idna==3.21
     # via
     #   requests
     #   trio
@@ -58,7 +58,7 @@ sniffio==1.3.1
     # via trio
 sortedcontainers==2.4.0
     # via trio
-soupsieve==4.1.3
+soupsieve==4.1.4
     # via beautifulsoup4
 trio==0.35.0
     # via
