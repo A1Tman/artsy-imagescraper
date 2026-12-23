@@ -42,7 +42,7 @@ pyqt5==5.15.11
     # via -r requirements.in
 pyqt5-qt5==5.15.2
     # via pyqt5
-pyqt5-sip==12.20.1
+pyqt5-sip==12.20.2
     # via pyqt5
 pysocks==1.7.1
     # via urllib3
@@ -58,7 +58,7 @@ sniffio==1.3.1
     # via trio
 sortedcontainers==2.4.0
     # via trio
-soupsieve==4.1.5
+soupsieve==4.1.6
     # via beautifulsoup4
 trio==0.35.0
     # via
